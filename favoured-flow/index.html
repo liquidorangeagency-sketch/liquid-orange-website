@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Favoured Flow — Liquid Orange HQ</title>
+<meta name="description" content="The Favoured Flow — a gentle letter from Liquid Orange HQ. Soft, honest notes from inside the business: what I'm building, what's working, and the systems keeping it all calm.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23FBF7F0'/%3E%3Ctext x='32' y='45' font-family='Georgia, Times New Roman, serif' font-size='30' letter-spacing='-1.5' text-anchor='middle' fill='%23F25C0A'%3ELO%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=Ms+Madi&display=swap" rel="stylesheet">
+<link href="https://api.fontshare.com/v2/css?f[]=switzer@300,400,500,600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --cream: #FBF7F0; --ink: #171009; --ink-2: #4A3B2E;
+    --orange: #F25C0A; --orange-hot: #FF6D1F; --orange-deep: #C74605;
+    --peach: #FFD9BE; --peach-soft: #FFEBDB; --blush: #F7E6DC; --rose: #E7C6B6;
+    --muted: #9C8B7C;
+    --line: rgba(23,16,9,0.09);
+    --blue-soft: #E4EDF5; --blue-deep: #3F5E80;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { min-height: 100vh; background: #EFE6DA; color: var(--ink); font-family: 'Switzer', sans-serif; line-height: 1.65; -webkit-font-smoothing: antialiased;
+    display: flex; align-items: center; justify-content: center; padding: 40px 20px; }
+  h1 { font-family: 'Fraunces', serif; font-weight: 400; font-optical-sizing: auto; }
+
+  input.field { font-family: 'Switzer'; font-size: 15px; padding: 15px 22px; border-radius: 100px; outline: none; width: 100%; color: var(--ink); }
+  input.field::placeholder { color: #BEAF9F; }
+  .cta { font-family: 'Switzer'; font-size: 15px; font-weight: 600; padding: 15px 30px; border-radius: 100px; border: none; cursor: pointer; white-space: nowrap; transition: background .25s, transform .25s; }
+
+  @keyframes rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+  .r { opacity: 0; animation: rise .85s cubic-bezier(.2,.7,.2,1) forwards; }
+
+  .card { position: relative; overflow: hidden; width: 100%; max-width: 1000px; background: var(--cream); border-radius: 26px; padding: 66px 66px 62px; box-shadow: 0 40px 90px -54px rgba(74,59,46,.55); }
+  .card::before { content:''; position:absolute; width: 520px; height: 520px; right: -180px; top: -220px; border-radius: 50%; background: radial-gradient(circle, var(--blush) 0%, transparent 68%); }
+  .card::after  { content:''; position:absolute; width: 440px; height: 440px; left: -200px; bottom: -240px; border-radius: 50%; background: radial-gradient(circle, var(--blue-soft) 0%, transparent 70%); }
+  .in { position: relative; display: grid; grid-template-columns: 1fr 380px; gap: 62px; align-items: center; }
+
+  .kicker { display:flex; align-items:center; gap:12px; font-size: 11px; font-weight: 600; letter-spacing: 0.26em; text-transform: uppercase; color: var(--blue-deep); margin-bottom: 24px; }
+  .kicker::after { content:''; height:1px; width:56px; background: var(--rose); }
+
+  .headline { font-family:'Fraunces',serif; font-weight: 300; font-size: clamp(40px, 5.4vw, 66px); line-height: 1; letter-spacing: -0.022em; margin-bottom: 24px; }
+  .headline .the { display:block; font-size: .32em; letter-spacing: 0.24em; text-transform: uppercase; color: var(--muted); font-weight: 500; margin-bottom: 12px; }
+  .headline em { font-style: italic; color: var(--orange); }
+
+  .lead { color: var(--ink-2); font-size: 16.5px; max-width: 410px; margin-bottom: 28px; }
+
+  .list { list-style:none; max-width: 410px; }
+  .list li { position: relative; padding: 13px 0 13px 26px; font-size: 15.5px; color: var(--ink-2); border-top: 1px solid var(--line); }
+  .list li:first-child { border-top: none; }
+  .list li::before { content:''; position:absolute; left: 3px; top: 21px; width:6px; height:6px; background: var(--orange); transform: rotate(45deg); }
+  .list b { font-weight: 500; color: var(--ink); }
+
+  .niche { position: relative; background: linear-gradient(180deg, var(--peach-soft) 0%, #FFF6EE 60%, var(--cream) 100%);
+    border: 1px solid var(--rose); border-radius: 190px 190px 24px 24px; padding: 48px 34px 34px; text-align: center;
+    box-shadow: inset 0 2px 20px rgba(255,255,255,.7), 0 24px 50px -34px rgba(199,70,5,.4); }
+  .niche .keyline { position:absolute; inset: 12px; border: 1px solid rgba(231,198,182,.7); border-radius: 178px 178px 16px 16px; pointer-events:none; }
+  .niche .cap { position: relative; font-family: 'Ms Madi', cursive; font-size: 36px; color: var(--orange-deep); line-height: 1; margin-bottom: 26px; padding-top: 8px; }
+  .niche form { position: relative; }
+  .niche .field { border: 1px solid var(--rose); background: #fff; margin-bottom: 12px; text-align: center; }
+  .niche .field:focus { border-color: var(--orange); }
+  .niche .cta { width: 100%; background: var(--orange); color: #fff; }
+  .niche .cta:hover { background: var(--orange-hot); transform: translateY(-1px); }
+  .niche .fine { position: relative; font-size: 11.5px; color: var(--muted); margin-top: 15px; }
+
+  .signoff { position: relative; grid-column: 1 / -1; margin-top: 20px; padding-top: 26px; border-top: 1px solid var(--line); display:flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
+  .signoff .from { font-family:'Ms Madi',cursive; font-size: 26px; color: var(--orange-deep); line-height: 1; }
+  .signoff .foot { font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); }
+
+  /* success state */
+  .done { display:none; position: relative; text-align: center; }
+  .done.show { display:block; animation: rise .6s ease forwards; }
+  .done .tick { width: 48px; height: 48px; border-radius: 50%; background: var(--orange); color:#fff; display:flex; align-items:center; justify-content:center; margin: 0 auto 12px; font-size: 22px; }
+  .done p { color: var(--ink-2); font-size: 14.5px; }
+  .form-wrap.hide { display:none; }
+  .err { display:none; color: var(--orange-deep); font-size: 12.5px; margin-top: 10px; }
+  .err.show { display:block; }
+  .cta[disabled] { opacity: .6; cursor: default; }
+
+  @media (max-width: 840px){
+    .card { padding: 46px 26px; }
+    .in { grid-template-columns: 1fr; gap: 40px; max-width: 430px; margin: 0 auto; }
+    .signoff { justify-content: center; text-align: center; }
+  }
+</style>
+</head>
+<body>
+
+<main class="card">
+  <div class="in">
+    <div>
+      <div class="kicker r" style="animation-delay:.05s">A letter from Liquid Orange HQ</div>
+      <h1 class="headline r" style="animation-delay:.14s"><span class="the">The Favoured</span> <em>Flow.</em></h1>
+      <p class="lead r" style="animation-delay:.24s">Soft, honest notes from inside the business — what I'm building, what's actually working, and the systems keeping it all calm.</p>
+      <ul class="list">
+        <li class="r" style="animation-delay:.32s"><b>Behind the scenes</b> of the business, monthly</li>
+        <li class="r" style="animation-delay:.39s"><b>What I'm building</b> — and what I'm learning</li>
+        <li class="r" style="animation-delay:.46s"><b>The systems</b> keeping it all in flow</li>
+      </ul>
+    </div>
+
+    <div class="niche r" style="animation-delay:.52s">
+      <span class="keyline"></span>
+      <div class="cap">join the flow</div>
+      <div class="form-wrap" id="formWrap">
+        <form id="ff" onsubmit="return handleJoin(event)">
+          <input class="field" id="email" type="email" required placeholder="Your email" aria-label="Your email address">
+          <button class="cta" id="submitBtn" type="submit">Save your seat</button>
+        </form>
+        <p class="fine">A gentle letter, now and then. No spam.</p>
+        <p class="err" id="err"></p>
+      </div>
+      <div class="done" id="done">
+        <div class="tick">&#10003;</div>
+        <p>You're in — welcome to <b>The Favoured Flow.</b><br>Keep an eye on your inbox.</p>
+      </div>
+    </div>
+
+    <div class="signoff r" style="animation-delay:.6s">
+      <span class="from">Kristan &#215;</span>
+      <span class="foot">The Favoured Flow · Liquid Orange HQ</span>
+    </div>
+  </div>
+</main>
+
+<script>
+  // Saves the email to Supabase + adds the contact to the Resend audience,
+  // via the favoured-flow-subscribe Edge Function (no secrets live in this page).
+  var SUBSCRIBE_URL = 'https://iebltfkbjjgdgudqdtzr.supabase.co/functions/v1/favoured-flow-subscribe';
+
+  async function handleJoin(e){
+    e.preventDefault();
+    var email = document.getElementById('email').value.trim();
+    var btn = document.getElementById('submitBtn');
+    var err = document.getElementById('err');
+    if(!email) return false;
+
+    err.classList.remove('show');
+    btn.disabled = true;
+    var label = btn.textContent;
+    btn.textContent = 'One moment…';
+
+    try {
+      var res = await fetch(SUBSCRIBE_URL, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email: email })
+      });
+      if (!res.ok) {
+        var data = {};
+        try { data = await res.json(); } catch (_) {}
+        throw new Error(data.error || 'Something went wrong. Please try again.');
+      }
+      document.getElementById('formWrap').classList.add('hide');
+      document.getElementById('done').classList.add('show');
+    } catch (ex) {
+      err.textContent = ex.message || 'Something went wrong. Please try again.';
+      err.classList.add('show');
+      btn.disabled = false;
+      btn.textContent = label;
+    }
+    return false;
+  }
+</script>
+
+</body>
+</html>
