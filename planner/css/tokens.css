@@ -1,0 +1,30 @@
+/* Design tokens only. Values mirror web/js/colours.js — if you change one,
+   change both, and tests/colours.test.mjs will tell you if contrast broke. */
+:root {
+  color-scheme: light;
+
+  --pl-bg: #FFF6F2;
+  --pl-surface: #FFFFFF;
+  --pl-ink: #3A1024;
+  --pl-muted: #87616F;
+  --pl-line: rgba(222, 53, 102, 0.14);
+  --pl-line-soft: rgba(222, 53, 102, 0.08);
+
+  --pl-primary: #DE3566;
+  --pl-primary-soft: #FFE6EE;
+  --pl-primary-ink: #B81F4B;
+  --pl-overdue: #C22753;
+  --pl-overdue-soft: #FFE0E9;
+  --pl-doing: #FF9B3D;
+  --pl-doing-soft: #FFE9D2;
+  --pl-done: #628A2C;
+  --pl-track: #F6E4EA;
+  --pl-chip: #FBEDF1;
+
+  --pl-sans: 'General Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --pl-body: 'Poppins', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --pl-radius: 14px;
+  --pl-radius-lg: 18px;
+  --pl-gap: 14px;
+}
